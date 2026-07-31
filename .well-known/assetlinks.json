@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mathi.finance",
+      "sha256_cert_fingerprints": [
+        "B1:F2:77:E9:13:22:23:AE:DB:A6:1A:14:C6:81:7C:F1:11:18:7F:EA:1D:3E:28:F0:4A:45:01:BA:FD:AC:1C:96"
+      ]
+    }
+  }
+]
